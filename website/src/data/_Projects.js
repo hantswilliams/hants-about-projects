@@ -3,6 +3,27 @@ import React from "react";
 const projects = [
   {
     category: "Project",
+    title: "(2025) Drone Computer Vision",
+    slug: "#drone-computer-vision",
+    subtitle: "A project exploring computer vision techniques for drone applications.",
+    period: "June 2025",
+    tech: "Python, OpenCV, TensorFlow",
+    description: (
+      <>
+        <p>
+          This project explores computer vision techniques for drone applications, including object detection and tracking.
+        </p>
+      </>
+    ),
+    links: [
+      {
+        name: "GitHub repository",
+        link: "https://github.com/hantswilliams/drone-streaming-site"
+      }
+    ]
+  },
+  {
+    category: "Project",
     title:"(2025) LLMs for Medical Ethics",
     slug: "#llm-ethics-hec-research",
     subtitle: "Comparing 4 LLM outputs for human judged accuracy to real-world medical ethics scenarios.",

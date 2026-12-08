@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "title": "Design System: Hants Williams",
+  "extensions": {
+    "colorMeta": {
+      "green": {
+        "role": "primary",
+        "displayName": "Institutional Green",
+        "canonical": "#16453c",
+        "tonalRamp": ["oklch(16% 0.03 172)", "oklch(26% 0.045 172)", "oklch(36% 0.06 172)", "oklch(48% 0.07 172)", "oklch(60% 0.07 172)", "oklch(74% 0.06 172)", "oklch(86% 0.04 172)", "oklch(95% 0.015 172)"]
+      },
+      "green-deep": {
+        "role": "primary",
+        "displayName": "Deep Green",
+        "canonical": "#0f332c",
+        "tonalRamp": ["oklch(15% 0.03 174)", "oklch(24% 0.04 174)", "oklch(29% 0.047 174)", "oklch(42% 0.06 174)", "oklch(56% 0.065 174)", "oklch(72% 0.055 174)", "oklch(85% 0.035 174)", "oklch(95% 0.015 174)"]
+      },
+      "mint": {
+        "role": "primary",
+        "displayName": "Mint",
+        "canonical": "#bde5d7",
+        "tonalRamp": ["oklch(18% 0.03 170)", "oklch(30% 0.045 170)", "oklch(44% 0.055 170)", "oklch(58% 0.06 170)", "oklch(72% 0.06 170)", "oklch(82% 0.055 170)", "oklch(88% 0.05 170)", "oklch(95% 0.02 170)"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": ["oklch(15% 0 0)", "oklch(28% 0 0)", "oklch(42% 0 0)", "oklch(56% 0 0)", "oklch(70% 0 0)", "oklch(84% 0 0)", "oklch(93% 0 0)", "oklch(100% 0 0)"]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#12201d",
+        "tonalRamp": ["oklch(15% 0.015 175)", "oklch(23% 0.02 175)", "oklch(34% 0.02 175)", "oklch(46% 0.018 175)", "oklch(60% 0.015 175)", "oklch(74% 0.012 175)", "oklch(87% 0.008 175)", "oklch(95% 0.005 175)"]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#44534f",
+        "tonalRamp": ["oklch(16% 0.012 175)", "oklch(28% 0.016 175)", "oklch(42% 0.02 175)", "oklch(52% 0.018 175)", "oklch(64% 0.015 175)", "oklch(76% 0.012 175)", "oklch(88% 0.008 175)", "oklch(95% 0.005 175)"]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#d5ddda",
+        "tonalRamp": ["oklch(18% 0.01 172)", "oklch(32% 0.012 172)", "oklch(46% 0.012 172)", "oklch(60% 0.012 172)", "oklch(74% 0.011 172)", "oklch(88% 0.01 172)", "oklch(93% 0.007 172)", "oklch(97% 0.004 172)"]
+      },
+      "wash": {
+        "role": "neutral",
+        "displayName": "Wash",
+        "canonical": "#eef4f1",
+        "tonalRamp": ["oklch(18% 0.01 168)", "oklch(32% 0.012 168)", "oklch(46% 0.012 168)", "oklch(60% 0.012 168)", "oklch(74% 0.011 168)", "oklch(86% 0.01 168)", "oklch(92% 0.009 168)", "oklch(96% 0.008 168)"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The person's name on the identity plate. 1.75rem at 820px and below." },
+      "headline": { "displayName": "Headline", "purpose": "The page headline at the top of the record; one per page, max 16em, balanced." },
+      "title": { "displayName": "Title", "purpose": "Section headings sitting on a 2px ink rule. The contact band heading runs larger, up to 2.125rem." },
+      "entry-title": { "displayName": "Entry title", "purpose": "The role held in an experience entry." },
+      "citation-title": { "displayName": "Citation title", "purpose": "A publication title, max 36em." },
+      "lede": { "displayName": "Lede", "purpose": "Biography paragraphs under the headline, secondary ink, max 37em." },
+      "body": { "displayName": "Body", "purpose": "Row values, results and notes; prose capped at 36 to 44em." },
+      "label": { "displayName": "Label", "purpose": "Row labels, dates and years (tabular lining numerals), button text. Sentence case." },
+      "small": { "displayName": "Small", "purpose": "Navigation (weight 600), source lines, citation metadata. Footer steps down to 0.875rem." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "button-colour", "value": "background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), color 0.18s cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "The only transition in the system: button fill and text colour on hover. Removed under prefers-reduced-motion." },
+      { "name": "scroll", "value": "scroll-behavior: smooth", "purpose": "In-page jump to the contact band. Set to auto under prefers-reduced-motion." }
+    ],
+    "breakpoints": [
+      { "name": "compact", "value": "820px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Button on green",
+      "kind": "button",
+      "refersTo": "button-on-green",
+      "description": "The single filled control on the identity column; white on green, mint on hover.",
+      "html": "<div class=\"ds-on-green\"><a class=\"ds-btn-on-green\" href=\"#\">Download CV <small>(PDF)</small></a></div>",
+      "css": ".ds-on-green { background: var(--green, #16453c); padding: 24px; font-family: var(--sans, 'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif); } .ds-btn-on-green { display: inline-block; background: #fff; color: var(--green, #16453c); font-weight: 700; padding: 14px 20px; text-decoration: none; transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), color 0.18s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-on-green:hover { background: var(--mint, #bde5d7); color: var(--green-deep, #0f332c); } .ds-btn-on-green:focus-visible { outline: 3px solid #fff; outline-offset: 3px; } .ds-btn-on-green small { font-size: 0.8125rem; font-weight: 400; }"
+    },
+    {
+      "name": "Button on paper",
+      "kind": "button",
+      "refersTo": "button-on-paper",
+      "description": "The same button on white or wash surfaces; green fill, deep green on hover.",
+      "html": "<a class=\"ds-btn-on-paper\" href=\"#\">name@example.com</a>",
+      "css": ".ds-btn-on-paper { display: inline-block; background: var(--green, #16453c); color: #fff; font-family: var(--sans, 'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif); font-weight: 700; padding: 14px 20px; text-decoration: none; transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), color 0.18s cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-on-paper:hover { background: var(--green-deep, #0f332c); } .ds-btn-on-paper:focus-visible { outline: 3px solid var(--green, #16453c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Three underlined text links at the top of the record; the current page carries a 3px underline.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" aria-current=\"page\">Profile</a><a href=\"#\">Publications</a><a href=\"#\">Contact</a></nav>",
+      "css": ".ds-nav { display: flex; justify-content: flex-end; gap: clamp(18px, 2.2vw, 32px); font-family: var(--sans, 'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif); font-size: 0.9375rem; font-weight: 600; color: var(--ink, #12201d); } .ds-nav a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; } .ds-nav a:hover { text-decoration-thickness: 2px; } .ds-nav a[aria-current=\"page\"] { text-decoration-thickness: 3px; } .ds-nav a:focus-visible { outline: 3px solid var(--green, #16453c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Identity column",
+      "kind": "custom",
+      "refersTo": "identity-panel",
+      "description": "The signature component: green name plate with serif name, mint title, and one white button plus underlined links. Sits under a square portrait and stays fixed on desktop.",
+      "html": "<div class=\"ds-id\"><p class=\"ds-id-name\">Hants Williams, PhD, RN</p><p class=\"ds-id-title\">Executive Director, Data Strategy &amp; Data Governance, Fordham University</p><div class=\"ds-id-actions\"><a class=\"ds-id-button\" href=\"#\">Download CV <small>(PDF)</small></a><a href=\"#\">Email</a><a href=\"#\">LinkedIn</a></div></div>",
+      "css": ".ds-id { display: flex; flex-direction: column; min-height: 320px; max-width: 480px; background: var(--green, #16453c); color: #fff; padding: 32px 40px 40px; font-family: var(--sans, 'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif); line-height: 1.5; } .ds-id-name { margin: 0; font-family: var(--serif, 'Source Serif 4 Variable', Georgia, 'Times New Roman', serif); font-weight: 700; font-size: clamp(1.75rem, 3.05vw, 2.75rem); line-height: 1.05; letter-spacing: -0.01em; text-wrap: balance; } .ds-id-title { margin: 12px 0 0; color: var(--mint, #bde5d7); font-size: clamp(1rem, 1.25vw, 1.125rem); line-height: 1.4; max-width: 24em; } .ds-id-actions { margin-top: auto; padding-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 22px; } .ds-id-actions a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; } .ds-id-actions a:hover { text-decoration-thickness: 2px; } .ds-id-actions a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; } .ds-id-actions .ds-id-button { display: inline-block; background: #fff; color: var(--green, #16453c); font-weight: 700; padding: 14px 20px; text-decoration: none; transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1), color 0.18s cubic-bezier(0.16, 1, 0.3, 1); } .ds-id-actions .ds-id-button:hover { background: var(--mint, #bde5d7); color: var(--green-deep, #0f332c); } .ds-id-button small { font-size: 0.8125rem; font-weight: 400; }"
+    },
+    {
+      "name": "Fact list",
+      "kind": "custom",
+      "refersTo": "fact-row",
+      "description": "Ruled definition list: bold label in a 190px column, value in secondary ink, 2px ink rule on top, hairline under each row.",
+      "html": "<dl class=\"ds-facts\"><div><dt>Current</dt><dd>Fordham University; voluntary faculty in Biomedical Informatics, Stony Brook Medicine</dd></div><div><dt>Education</dt><dd>PhD, Duke University; postdoctoral fellowship, University of Maryland, Baltimore</dd></div></dl>",
+      "css": ".ds-facts { margin: 0; border-top: 2px solid var(--ink, #12201d); font-family: var(--sans, 'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif); line-height: 1.5; color: var(--ink, #12201d); } .ds-facts > div { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 4px 24px; padding: 13px 0; border-bottom: 1px solid var(--rule, #d5ddda); } .ds-facts dt { font-weight: 700; } .ds-facts dd { margin: 0; color: var(--ink-2, #44534f); }"
+    },
+    {
+      "name": "Role entry",
+      "kind": "custom",
+      "refersTo": "role-entry",
+      "description": "Experience row under a section heading: tabular dates, role, organisation in green, result, and a source link.",
+      "html": "<section class=\"ds-section\"><h2>Experience</h2><ol class=\"ds-roles\"><li><p class=\"ds-dates\">2020 to 2024</p><div><h3>Data Scientist (contract), first data science hire</h3><p class=\"ds-org\">Parsley Health</p><p class=\"ds-result\">Created and clinically validated the Parsley Symptom Index, completed more than one million times.</p><p class=\"ds-source\">Source: <a href=\"#\">PubMed 33999007</a></p></div></li></ol></section>",
+      "css": ".ds-section { font-family: var(--sans, 'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif); line-height: 1.5; color: var(--ink, #12201d); } .ds-section h2 { margin: 0; font-family: var(--serif, 'Source Serif 4 Variable', Georgia, 'Times New Roman', serif); font-weight: 600; font-size: clamp(1.5rem, 2vw, 1.75rem); line-height: 1.15; letter-spacing: -0.01em; padding-bottom: 14px; border-bottom: 2px solid var(--ink, #12201d); } .ds-roles { margin: 0; padding: 0; list-style: none; } .ds-roles > li { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 4px 24px; padding: 22px 0 24px; border-bottom: 1px solid var(--rule, #d5ddda); } .ds-roles p { margin: 0; } .ds-roles .ds-dates { font-weight: 700; font-variant-numeric: lining-nums tabular-nums; } .ds-roles h3 { margin: 0; font-size: 1.125rem; font-weight: 700; line-height: 1.3; text-wrap: balance; } .ds-roles .ds-org { color: var(--green, #16453c); font-weight: 600; margin-top: 2px; } .ds-roles .ds-result { color: var(--ink-2, #44534f); margin-top: 8px; max-width: 40em; } .ds-roles .ds-source { margin-top: 8px; font-size: 0.9375rem; } .ds-roles a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; } .ds-roles a:hover { text-decoration-thickness: 2px; } .ds-roles a:focus-visible { outline: 3px solid var(--green, #16453c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Publication entry",
+      "kind": "custom",
+      "refersTo": "publication-entry",
+      "description": "Citation row: bold tabular year in a 72px column, serif title, then authors, italic venue and source in secondary ink.",
+      "html": "<ol class=\"ds-pubs\"><li><p class=\"ds-year\">2021</p><div><h3>Publication title set in the serif at citation size</h3><p class=\"ds-meta\">Author A, Author B, Williams H</p><p class=\"ds-meta\"><em>Journal name</em></p><p class=\"ds-meta\">Source: <a href=\"#\">PubMed</a></p></div></li></ol>",
+      "css": ".ds-pubs { margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--ink, #12201d); font-family: var(--sans, 'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif); line-height: 1.5; color: var(--ink, #12201d); } .ds-pubs > li { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 4px 24px; padding: 18px 0 20px; border-bottom: 1px solid var(--rule, #d5ddda); } .ds-pubs p { margin: 0; } .ds-pubs .ds-year { font-weight: 700; font-variant-numeric: lining-nums tabular-nums; } .ds-pubs h3 { margin: 0; font-family: var(--serif, 'Source Serif 4 Variable', Georgia, 'Times New Roman', serif); font-size: 1.1875rem; font-weight: 600; line-height: 1.3; max-width: 36em; } .ds-pubs .ds-meta { color: var(--ink-2, #44534f); font-size: 0.9375rem; margin-top: 4px; max-width: 44em; } .ds-pubs a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; } .ds-pubs a:hover { text-decoration-thickness: 2px; } .ds-pubs a:focus-visible { outline: 3px solid var(--green, #16453c); outline-offset: 3px; }"
+    },
+    {
+      "name": "Contact band",
+      "kind": "custom",
+      "refersTo": "contact-band",
+      "description": "Wash band closing every page: serif question, one line of text, a green button and plain links.",
+      "html": "<section class=\"ds-contact\"><h2>Considering Hants for a leadership role or a board?</h2><p>The CV has the full record. Email is the fastest way to reach Hants directly.</p><div class=\"ds-contact-links\"><a class=\"ds-contact-button\" href=\"#\">name@example.com</a><a href=\"#\">Download CV (PDF)</a><a href=\"#\">LinkedIn</a></div></section>",
+      "css": ".ds-contact { background: var(--wash, #eef4f1); padding: clamp(36px, 4.5vw, 64px) clamp(20px, 5.5vw, 80px); font-family: var(--sans, 'Public Sans Variable', 'Helvetica Neue', Arial, sans-serif); line-height: 1.5; color: var(--ink, #12201d); } .ds-contact h2 { margin: 0; font-family: var(--serif, 'Source Serif 4 Variable', Georgia, 'Times New Roman', serif); font-weight: 600; font-size: clamp(1.5rem, 2.4vw, 2.125rem); line-height: 1.15; letter-spacing: -0.01em; max-width: 20em; text-wrap: balance; } .ds-contact p { margin: 12px 0 0; color: var(--ink-2, #44534f); max-width: 36em; } .ds-contact-links { margin-top: 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; } .ds-contact-links a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; } .ds-contact-links a:hover { text-decoration-thickness: 2px; } .ds-contact-links a:focus-visible { outline: 3px solid var(--green, #16453c); outline-offset: 3px; } .ds-contact-links .ds-contact-button { display: inline-block; background: var(--green, #16453c); color: #fff; font-weight: 700; padding: 14px 20px; text-decoration: none; transition: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1); } .ds-contact-links .ds-contact-button:hover { background: var(--green-deep, #0f332c); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Leadership Profile",
+    "overview": "The site reads like the leadership page an institution publishes for one of its senior people: a portrait, a name and a title on a deep green panel, and beside it a plainly ruled record of roles, results and sources. Nothing performs. Seniority comes through restraint and through the specificity of what each row says.\n\nThe page is two parts that behave differently. The identity column (portrait above a green name plate) is fixed to the viewport on desktop; the record scrolls past it on white. Everything in the record is a ruled list: a bold label or date on the left, the fact on the right, a hairline beneath. The only filled shapes are the green column, the square buttons and one pale wash band behind the contact block.\n\nColour is one green and its relatives, used as surface on the identity column and as a small accent in the record. Type is one serif for the name and headings and one sans for everything else. There is no entrance animation; the only motion is a colour transition on the button and smooth in-page scrolling, both switched off under reduced motion.",
+    "keyCharacteristics": [
+      "A fixed green identity column beside a scrolling white record",
+      "Ruled rows with a label column, never boxed items",
+      "Square corners everywhere; no radius, no shadows",
+      "Links are underlined text; the button is the one filled control",
+      "Source Serif 4 for name and headings, Public Sans for everything else",
+      "Flat and static: no entrance or scroll-driven animation"
+    ],
+    "rules": [
+      { "name": "The One Green Rule", "body": "Green is the only hue. Large on the identity column, small in the record (organisation names, the contact button, focus). No second accent exists, and no state colours are defined.", "section": "colors" },
+      { "name": "The Mint Stays On Green Rule", "body": "Mint is text or a hover fill on the green column. It is not used on white, where it would have no contrast.", "section": "colors" },
+      { "name": "The Sentence Case Rule", "body": "Every heading, label and navigation item is sentence case at normal tracking. The system has no uppercase, letter-spaced label style.", "section": "typography" },
+      { "name": "The Weight Carries Hierarchy Rule", "body": "Within the sans, hierarchy is weight (400, 600, 700) and ink versus secondary ink, at nearly one size. Size steps are reserved for the serif.", "section": "typography" },
+      { "name": "The Tabular Dates Rule", "body": "Dates and years in the left column use tabular lining numerals so the column aligns down the page.", "section": "typography" },
+      { "name": "The No Shadow Rule", "body": "No element casts a shadow in any state. Hover and focus are expressed by colour and line weight.", "section": "elevation" },
+      { "name": "The Two Rules Rule", "body": "A 2px ink line marks where a list begins; a 1px hairline separates its rows. No other line weights or line colours exist.", "section": "shapes" }
+    ],
+    "dos": [
+      "Do present any new content as ruled rows: a bold label, date or year in the left column, the fact on the right, a 1px hairline beneath.",
+      "Do open every list with a 2px ink rule, either its own or the section heading's.",
+      "Do keep corners square (radius 0) on every surface, image and control.",
+      "Do keep links underlined and let hover thicken the line (1px to 2px) rather than change colour.",
+      "Do use one button per action group and make the other actions plain links.",
+      "Do attach a \"Source:\" link to a claim wherever a public source exists.",
+      "Do keep the record within 880px and prose within 36 to 44em.",
+      "Do set dates and years in bold tabular lining numerals.",
+      "Do keep focus visible: 3px outline, 3px offset, green on light and white on green."
+    ],
+    "donts": [
+      "Don't put content in cards, tiles or outlined boxes; the row and the rule are the only containers.",
+      "Don't add icons, including beside links, buttons or contact details.",
+      "Don't add shadows, gradients or rounded corners.",
+      "Don't introduce a second accent hue or use mint off the green column.",
+      "Don't set labels or headings in uppercase or with added letter-spacing.",
+      "Don't add entrance, scroll-triggered or hover-movement animation; colour transitions on the button are the limit.",
+      "Don't use the serif for running text or the sans for the name and section headings.",
+      "Don't remove link underlines, apart from the name linking home on the identity plate."
+    ]
+  }
+}

@@ -8,7 +8,7 @@ web
 
 ## Stack
 
-Astro, static output, deployed to Cloudflare Pages. Chosen by the owner for the reboot; replaces the Docusaurus site in `website/`. The site must stay fully static.
+Astro, static output, deployed to Cloudflare Pages. Chosen by the owner for the reboot; replaced the earlier Docusaurus template site, which has been removed. The site must stay fully static.
 
 ## Users
 
@@ -40,8 +40,7 @@ Visitors are typically on a desktop during a candidate review, often with the r�
 
 - `Hants_Williams_Healthcare_AI_Executive_Research_Leadership_V3.docx`: current executive résumé, the source for positioning and accomplishments (supersedes V2; uses "clinician-scientist" and adds privacy-preserving AI tooling and AI-assisted research review).
 - `Hants Williams CV Academic August 2026 v2.docx`: full academic CV with publications, funding, awards, patents, and presentations.
-- `website/publications/*.md`: existing publication entries; missing the 2026 papers, and six carry a placeholder date.
-- `website/static/img/hants.jpeg`: headshot. `website/static/img/hw_black_logo.png`, `hw_white_logo.png`: monogram logos.
+- `site/src/assets/hants-williams-original.jpeg`: original headshot. `site/src/assets/hw_black_logo.png`, `hw_white_logo.png`: monogram logos (not yet used on the site).
 - Public links cited in the résumé: Parsley Symptom Index on PubMed (33999007), the Yosi Health advisory announcement, the Stony Brook 2024 news archive, ClinicalTrials.gov NCT02394587.
 - OptionsMD dates are 2021 to 2023 (confirmed by the owner). Still to confirm: the publication status of the Frontiers in Education paper.
 - No testimonials, press quotes, or photography beyond the headshot exist; do not fabricate any.

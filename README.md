@@ -1,4 +1,4 @@
-# hants-williams.com
+# about.hants-williams.com
 
 Personal site for Hants Williams, PhD, RN. A static [Astro](https://astro.build) site in `site/`.
 

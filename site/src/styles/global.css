@@ -406,6 +406,16 @@ a:hover {
   font-size: 0.875rem;
 }
 
+.foot p {
+  margin: 0;
+}
+
+.foot__build {
+  margin-top: 4px;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
 /* Small screens: the identity column becomes a compact block on top */
 
 @media (max-width: 820px) {

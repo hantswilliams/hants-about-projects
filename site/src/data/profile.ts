@@ -4,7 +4,7 @@
 export const person = {
   name: "Hants Williams, PhD, RN",
   title: "Executive Director, Data Strategy & Data Governance, Fordham University",
-  headline: "Healthcare AI executive and research leader",
+  headline: "Healthcare data/AI executive and research leader",
   location: "New York, NY",
   email: "hantsawilliams@gmail.com",
   linkedin: "https://www.linkedin.com/in/hantswilliams/",
@@ -13,13 +13,13 @@ export const person = {
 };
 
 export const bio = [
-  "Hants Williams is a clinician-scientist, applied AI researcher and technology executive. A Duke-trained PhD and registered nurse, Hants has worked across research universities, academic medical centers, healthcare startups and enterprise technology, with more than a decade of hands-on software, machine learning and healthcare data engineering.",
-  "Creator of the Parsley Symptom Index, completed more than one million times, and leader of school-wide research at Stony Brook University before joining Fordham in 2026.",
+  "Hants Williams is a clinician-scientist, applied AI researcher and technology executive. A Duke-trained PhD and registered nurse, Hants has worked across research universities, academic medical centers, healthcare startups and enterprise technology, with more than a decade of hands-on software, machine learning and healthcare data engineering experience.",
+  "Meaningful activities: creator of the Parsley Symptom Index which has been completed more than one million times; developed Ai clinical decision tool for psychiatric care that led to optionsMD acquisition by Resilience Lab; leader of school-wide research at Stony Brook University SHP before joining Fordham in 2026;",
 ];
 
 export const summary = [
-  { label: "Current", value: "Fordham University; voluntary faculty in Biomedical Informatics, Stony Brook Medicine" },
-  { label: "Previously", value: "Stony Brook University, VirtualHealth, Parsley Health, OptionsMD, BioVirtua" },
+  { label: "Current", value: "Executive Director, Data Strategy & Data Governance, Fordham University; Adjunct Clinical Associate Professor faculty in Biomedical Informatics, Stony Brook Medicine" },
+  { label: "Previously", value: "Stony Brook University/Medicine, VirtualHealth, Parsley Health, OptionsMD, BioVirtua" },
   { label: "Education", value: "PhD, Duke University; postdoctoral fellowship, University of Maryland, Baltimore" },
   { label: "Research", value: "20+ peer-reviewed publications; NIH/NINR predoctoral and postdoctoral funding" },
 ];
@@ -133,7 +133,7 @@ export const education = [
   { label: "2011 to 2015", value: "PhD, Nursing Science, Duke University. NIH/NINR predoctoral fellow" },
   { label: "2009 to 2011", value: "Bachelor of Science in Nursing, San Francisco State University" },
   { label: "2007 to 2009", value: "Bachelor of Science, Psychology and Behavioral Science, San José State University" },
-  { label: "Licensure", value: "Registered Nurse, New York and California" },
+  { label: "Licensure", value: "Registered Nurse, New York and California ; 2011 to present" },
 ];
 
 export const funding = [

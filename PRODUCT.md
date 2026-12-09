@@ -33,7 +33,7 @@ Visitors are typically on a desktop during a candidate review, often with the r�
 - Sections confirmed for the reboot: landing page, publications, downloadable CV.
 - Dropped: the projects page, the docs cheat sheets, and the blog (inherited from the original template).
 - No phone number in the site's pages. The owner accepts it appearing in the downloadable CV PDF.
-- Undecided: the custom domain (`hants-williams.com` and `about.hants-williams.com` both appear in the old config).
+- Custom domain: `about.hants-williams.com`, on Cloudflare Pages project `hants-about-projects`. The apex `hants-williams.com` is a separate site from a separate repo.
 - Public CV: the executive résumé PDF (currently V3), served as `site/public/hants-williams-cv.pdf`.
 
 ## Evidence on Hand

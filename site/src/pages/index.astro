@@ -1,0 +1,103 @@
+---
+import Profile from "../layouts/Profile.astro";
+import { person, bio, summary, experience, appliedAI, education, funding, advisory } from "../data/profile";
+---
+
+<Profile
+  title={`${person.name} · ${person.headline}`}
+  description="Clinician-scientist, applied AI researcher and technology executive. Executive Director of Data Strategy and Data Governance at Fordham University."
+  current="profile"
+>
+  <h1 class="lead">{person.headline}</h1>
+  {bio.map((paragraph) => <p class="bio">{paragraph}</p>)}
+
+  <dl class="facts">
+    {
+      summary.map((item) => (
+        <div>
+          <dt>{item.label}</dt>
+          <dd>{item.value}</dd>
+        </div>
+      ))
+    }
+  </dl>
+
+  <section class="section" id="experience">
+    <h2>Experience</h2>
+    <ol class="roles">
+      {
+        experience.map((role) => (
+          <li>
+            <p class="dates">{role.dates}</p>
+            <div>
+              <h3>{role.role}</h3>
+              <p class="org">{role.org}</p>
+              <p class="result">{role.result}</p>
+              {role.source && (
+                <p class="source">
+                  Source: <a href={role.source.href}>{role.source.label}</a>
+                </p>
+              )}
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="section" id="applied-ai">
+    <h2>Applied AI work</h2>
+    <dl class="facts">
+      {
+        appliedAI.map((item) => (
+          <div>
+            <dt>{item.label}</dt>
+            <dd>{item.value}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <section class="section" id="education">
+    <h2>Education and licensure</h2>
+    <dl class="facts">
+      {
+        education.map((item) => (
+          <div>
+            <dt>{item.label}</dt>
+            <dd>{item.value}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <section class="section" id="funding">
+    <h2>Research funding</h2>
+    <dl class="facts">
+      {
+        funding.map((item) => (
+          <div>
+            <dt>{item.label}</dt>
+            <dd>{item.value}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+
+  <section class="section" id="advisory">
+    <h2>Advisory and editorial roles</h2>
+    <dl class="facts">
+      {
+        advisory.map((item) => (
+          <div>
+            <dt>{item.label}</dt>
+            <dd>{item.href ? <a href={item.href}>{item.value}</a> : item.value}</dd>
+          </div>
+        ))
+      }
+    </dl>
+  </section>
+</Profile>

@@ -1,0 +1,46 @@
+---
+import Profile from "../layouts/Profile.astro";
+import { person } from "../data/profile";
+import { publications } from "../data/publications";
+
+const sourceLabel = (href: string) =>
+  href.includes("doi.org/") ? `doi:${href.split("doi.org/")[1]}` : href.includes("pubmed") ? "PubMed" : "Link";
+---
+
+<Profile
+  title={`Publications · ${person.name}`}
+  description={`${publications.length} peer-reviewed publications by Hants Williams on clinical outcomes, biomedical informatics, AI evaluation and healthcare technology.`}
+  current="publications"
+>
+  <h1 class="lead">Publications</h1>
+  <p class="bio">
+    {publications.length} peer-reviewed publications from {publications[publications.length - 1].year} to {publications[0].year},
+    covering clinical outcomes, biomedical informatics, AI evaluation and healthcare technology.
+  </p>
+
+  <section class="section" aria-label="Publication list">
+    <h2>Peer reviewed</h2>
+    <ol class="pubs">
+      {
+        publications.map((pub) => (
+          <li>
+            <p class="year">{pub.year}</p>
+            <div>
+              <h3>{pub.title}</h3>
+              <p class="authors">{pub.authors}</p>
+              <p class="venue">
+                <em>{pub.venue}</em>
+                {pub.note && <span>. {pub.note}</span>}
+              </p>
+              {pub.href && (
+                <p class="source">
+                  Source: <a href={pub.href}>{sourceLabel(pub.href)}</a>
+                </p>
+              )}
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+</Profile>

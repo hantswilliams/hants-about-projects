@@ -1,6 +1,7 @@
 ---
 import "../styles/global.css";
 import { person } from "../data/profile";
+import { build } from "../data/build";
 
 interface Props {
   title: string;
@@ -70,7 +71,18 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
             </div>
           </section>
         </main>
-        <footer class="foot">{person.name} · {person.location}</footer>
+        <footer class="foot">
+          <p>{person.name} · {person.location}</p>
+          <p class="foot__build">
+            Last updated <time datetime={build.iso}>{build.label}</time>
+            {build.commit && (
+              <>
+                {" · version "}
+                <a href={build.commit.href}>{build.commit.short}</a>
+              </>
+            )}
+          </p>
+        </footer>
       </div>
     </div>
   </body>
